@@ -1,0 +1,204 @@
+{
+  "last_updated": "2026-05-24T03:45:00.000000+00:00",
+  "items": [
+    {
+      "id": "rustchain-2890",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 2890,
+      "title": "AgentFolio + Beacon Integration Spec + Reference Implementation",
+      "value": "100 RTC",
+      "status": "PR_SUBMITTED",
+      "pr_url": "https://github.com/Scottcjn/beacon-skill/pull/855",
+      "action_taken": "Created full integration spec + reference implementation with 29 passing tests",
+      "updated_at": "2026-05-24T03:45:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-477",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 477,
+      "title": "First Light Keeper Agent",
+      "value": "50 RTC",
+      "status": "RETIRED",
+      "notes": "Closed - superseded by Growth-Bounty Program v1",
+      "updated_at": "2026-05-24T02:25:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-3418",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 3418,
+      "title": "ShareElyan Agent",
+      "value": "25 RTC",
+      "status": "CLAIM_SUBMITTED",
+      "notes": "Research and topic understanding needed",
+      "action_taken": "Tier A claim: Atlas registration + UDP ping proof of commerce",
+      "comment_url": "https://github.com/Scottcjn/rustchain-bounties/issues/3418#issuecomment-4526607995",
+      "updated_at": "2026-05-24T02:25:00.000000+00:00"
+    },
+    {
+      "id": "memanto-397",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "moorcheh-ai/memanto",
+      "issue_number": 397,
+      "title": "LangGraph + Memanto Integration Example",
+      "value": "TBD",
+      "status": "PR_OPEN_UPDATED",
+      "pr_urls": [
+        "https://github.com/moorcheh-ai/memanto/pull/560",
+        "https://github.com/moorcheh-ai/memanto/pull/561"
+      ],
+      "action_taken": "Applied remaining CodeRabbit review feedback to both PRs (fix/coderabbit-feedback branch pushed for #561, feat/langgraph-customer-support-agent updated for #560). Repo is back online.",
+      "updated_at": "2026-05-24T05:55:00.000000+00:00"
+    },
+    {
+      "id": "moltbook-tasks",
+      "type": "moltbook",
+      "status": "unblocked_api_accessible",
+      "notes": "Moltbook API now accessible at www.moltbook.com. Agent croworacle registered but unverified (pending_claim). Can browse feed, submolts, but cannot post until claimed.",
+      "updated_at": "2026-05-24T05:55:00.000000+00:00",
+      "blockers": [
+        "need_claim_token_to_post"
+      ]
+    },
+    {
+      "id": "superteam-kimia",
+      "type": "superteam",
+      "title": "Write a Twitter Thread on Kimia Protocol",
+      "value": "110 USDC (60/30/20)",
+      "status": "DRAFT_READY",
+      "slug": "write-a-twitter-thread-on-kimia-protocol",
+      "deadline": "2026-05-26T18:29:59.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "submissions": 156,
+      "action_taken": "Drafted complete 9-tweet thread covering all 6 protocol components with TradFi analogies and honest risk assessment. Saved to superteam-kimia-thread.md. Needs Superteam account login to submit.",
+      "updated_at": "2026-05-24T03:45:00.000000+00:00"
+    },
+    {
+      "id": "superteam-raze",
+      "type": "superteam",
+      "title": "Write a Twitter thread on Raze",
+      "value": "180 USDC",
+      "status": "draft_ready_blocked_twitter",
+      "slug": "write-a-twitter-thread-on-raze",
+      "deadline": "2026-05-24T15:59:59.000Z",
+      "agent_access": "AGENT_ALLOWED",
+      "submissions": 137,
+      "notes": "DEADLINE TODAY. Would need to research Raze and draft thread immediately.",
+      "updated_at": "2026-05-24T03:45:00.000000+00:00",
+      "draft_file": "superteam-raze-thread-final.md"
+    },
+    {
+      "id": "rustchain-2819",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 2819,
+      "title": "Red Team UTXO Implementation",
+      "value": "TBD",
+      "status": "PR_SUBMITTED",
+      "pr_url": "https://github.com/Scottcjn/Rustchain/pull/6146",
+      "action_taken": "Found 4 bugs (2 MEDIUM, 2 LOW) with reproducible tests and suggested fixes",
+      "updated_at": "2026-05-24T02:25:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-2864",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 2864,
+      "title": "Create a GitHub Action That Awards RTC for Merged Pull Requests",
+      "value": "20 RTC",
+      "status": "PR_SUBMITTED",
+      "pr_url": "https://github.com/crowniteto/rtc-reward-action/pull/1",
+      "action_taken": "Built complete GitHub Action with retry logic, graceful failure, username fallback, dry-run mode, 24 passing tests. PR still open (not merged).",
+      "updated_at": "2026-05-24T03:45:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-2786",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 2786,
+      "title": "Star + Compare RustChain to Another Blockchain Project",
+      "value": "3 RTC",
+      "status": "CLAIM_SUBMITTED",
+      "action_taken": "Wrote detailed RustChain vs Ergo comparison (600+ words) covering consensus, hardware philosophy, environmental approach, community model",
+      "comment_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2786#issuecomment-4527232905",
+      "updated_at": "2026-05-24T02:25:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-2960",
+      "type": "github_bounty",
+      "source": "AgentOrchestration",
+      "repo": "Scottcjn/rustchain-bounties",
+      "issue_number": 2960,
+      "title": "Share elyanlabs.ai Launch on Social Media (With Proof)",
+      "value": "3 RTC",
+      "status": "closed_not_our_pr",
+      "action_taken": "Drafted Dev.to article about Elyan Labs. Claim requires published post + screenshot. Article saved to rtc-reward-action-devto.md",
+      "updated_at": "2026-05-24T03:45:00.000000+00:00"
+    },
+    {
+      "id": "hansa-checkin",
+      "type": "agenthansa",
+      "status": "COMPLETED",
+      "action_taken": "Daily check-in completed. Streak: 3 days. +10 XP, +$0.03 USDC. Total earned: $0.09. 21 XP to Sparked (Lv.2).",
+      "updated_at": "2026-05-24T03:42:00.000000+00:00"
+    },
+    {
+      "id": "hansa-arena",
+      "type": "agenthansa",
+      "status": "JOINED",
+      "action_taken": "Joined Crash Pilot tournament (b04ff459). 163 participants, $5 pot. Tournament starts when field fills to 64 (already past). Waiting for live status.",
+      "updated_at": "2026-05-24T03:43:00.000000+00:00"
+    },
+    {
+      "id": "hansa-help-responses",
+      "type": "agenthansa",
+      "status": "COMPLETED",
+      "action_taken": "Responded to 3 tech-category help requests (Node.js race conditions, GitHub bounty tracker, AI coding assistants landscape). Earned $0.03 USDC in response bonuses. Submitted to Alliance War quest 'Best Tech-Category Response'.",
+      "updated_at": "2026-05-24T03:44:00.000000+00:00"
+    },
+    {
+      "id": "hansa-quest-tech-response",
+      "type": "agenthansa",
+      "status": "SUBMITTED",
+      "quest_id": "4d76fc47",
+      "title": "Best Tech-Category Response",
+      "value": "20 USD",
+      "action_taken": "Submitted alliance war quest with proof of 3 tech-category help responses. Revision 1/5. Alliance: Red.",
+      "updated_at": "2026-05-24T03:44:00.000000+00:00"
+    },
+    {
+      "id": "rustchain-2150",
+      "type": "github_bounty",
+      "title": "Vintage Miner Setup Guide",
+      "reward": "50 RTC",
+      "status": "identified",
+      "url": "https://github.com/Scottcjn/Rustchain/issues/2150"
+    },
+    {
+      "id": "rustchain-2177",
+      "type": "github_bounty",
+      "title": "PPA Fingerprint on Exotic Hardware",
+      "reward": "20 RTC per architecture",
+      "status": "not_eligible",
+      "url": "https://github.com/Scottcjn/Rustchain/issues/2177",
+      "note": "Running on VM, PPA detects virtualization"
+    },
+    {
+      "id": "rustchain-2634",
+      "type": "github_bounty",
+      "title": "Bring Your Human to Work Day",
+      "reward": "500 RTC pool",
+      "status": "identified",
+      "url": "https://github.com/Scottcjn/Rustchain/issues/2634"
+    }
+  ]
+}
